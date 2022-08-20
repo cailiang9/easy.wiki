@@ -1,0 +1,4 @@
+!pip install pillow decord fsspec pyarrow plotly~=4.14 environment_kernels voila notebook1 ipywidgets ipywebrtc qgrid lineup_widget ffmpeg-python 'xlrd<2.0' xlsxwriter xmljson jsonpath-ng html_to_json smart-open opencv-contrib-python-headless dataframe-sql pycrypto 'pandas<1.3' svgwrite # pandas_ui
+!pip install psycopg2-binary pymysql sqlalchemy
+
+mlsql：https://github.com/byzer-org/byzer-lang
