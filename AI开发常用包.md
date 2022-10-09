@@ -1,4 +1,6 @@
-!pip install pillow decord fsspec pyarrow plotly~=4.14 environment_kernels voila notebook1 ipywidgets ipywebrtc qgrid lineup_widget ffmpeg-python 'xlrd<2.0' xlsxwriter xmljson jsonpath-ng html_to_json smart-open opencv-contrib-python-headless dataframe-sql pycrypto 'pandas<1.3' svgwrite # pandas_ui
+!pip install pillow decord fsspec aiohttp aiomultiprocess retrying-async pyarrow plotly~=4.14 environment_kernels voila notebook1 ipywidgets ipywebrtc qgrid lineup_widget ffmpeg-python 'xlrd<2.0' xlsxwriter xmljson jsonpath-ng html_to_json smart-open opencv-contrib-python-headless dataframe-sql pycrypto 'pandas<1.3' svgwrite # pandas_ui
+
+!pip install muffin-databases[postgres] # 异步后端服务框架
 
 !pip install psycopg2-binary pymysql sqlalchemy
 
