@@ -5,3 +5,9 @@
 !pip install psycopg2-binary pymysql sqlalchemy
 
 mlsql：https://github.com/byzer-org/byzer-lang
+
+k8s & serverless knative & kserve: https://knative.dev/docs/ https://github.com/kserve/kserve
+
+office: https://github.com/ONLYOFFICE
+
+vpn: https://www.zerotier.com/download/#downloadLinux
